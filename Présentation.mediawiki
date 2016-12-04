@@ -1,9 +1,3 @@
-Ce jeu de voiture a évolué depuis 2010 pour devenir assez complet, avec:
-* Blender: link et import, multi scène, mais assez peu de briques logiques
-* Les scripts python sont parfois complexes, et si ils sont compliqués, c'est qu'ils sont mal écrits et mal structurés. L'objectif de cette version est de corriger ces défauts.
-* La taille du jeu lui donne un niveau quasi pro.
-
-
 =Un jeu de voiture =
 Les voitures sont gérées par le moteur physique de Blender: [http://bulletphysics.org/wordpress/ Bullet] qui comprend un module spécialisé pour les véhicules.
 
