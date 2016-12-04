@@ -7,9 +7,9 @@ Ce jeu de voiture a évolué depuis 2010 pour devenir assez complet, avec:
 =Un jeu de voiture =
 Les voitures sont gérées par le moteur physique de Blender: [http://bulletphysics.org/wordpress/ Bullet] qui comprend un module spécialisé pour les véhicules.
 
-'''python
+```python
 import ast
-'''
+```
 
 ==Contexte==
 * Debian Jessie
