@@ -1,5 +1,3 @@
-[[https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png]]
-
 =Un jeu de voiture =
 Les voitures sont gérées par le moteur physique de Blender: [http://bulletphysics.org/wordpress/ Bullet] qui comprend un module spécialisé pour les véhicules.
 
@@ -28,7 +26,7 @@ Les ressources sur ce wiki [[Blender_Game_Bibliographie|Blender_Game_Bibliograph
 Tous les PC et les téléphones doivent être connectés '''sur un même routeur'''.
 
 ==Schéma==
-![Reseau](https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png)
+[[https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png]]
 
 ==JSON vs OSC==
 Tous ce qui est envoyé est converti en JSON, et encodé UTF-8 (json, encode). Le json met tout dans des dictionnaires, le décodage est facile(json, ast sont des modules standard), de même que la récupération des messages triés.
