@@ -1,0 +1,21 @@
+=json ast=
+
+<syntaxhighlight lang ="python">
+import json
+import ast
+</syntaxhighlight>
+
+==Encodage de data==
+python
+if isinstance(data, dict):
+    json_data = json.dumps(data)
+
+<syntaxhighlight lang ="python">
+if isinstance(data, dict):
+    json_data = json.dumps(data).encode("utf-8")
+</syntaxhighlight>
+
+==Décodage d'un message==
+<syntaxhighlight lang ="python">
+decoded_message = ast.literal_eval(message.decode("utf-8"))
+</syntaxhighlight>
