@@ -26,7 +26,7 @@ Les ressources sur ce wiki [[Blender_Game_Bibliographie|Blender_Game_Bibliograph
 Tous les PC et les téléphones doivent être connectés '''sur un même routeur'''.
 
 ==Schéma==
-![Réseau](https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png | 400px)
+![Réseau](https://github.com/sergeLabo/Buggy/blob/master/reseau_shema_principe.png)
 
 ==JSON vs OSC==
 Tous ce qui est envoyé est converti en JSON, et encodé UTF-8 (json, encode). Le json met tout dans des dictionnaires, le décodage est facile(json, ast sont des modules standard), de même que la récupération des messages triés.
