@@ -17,22 +17,6 @@ import ast
 * Un seul joueur par PC en réseau, sinon 4 maxi avec 2 joysticks.
 * Le jeu est contrôlé par un dictateur bienveillant à vie sur un des téléphones.
 * Le serveur se lance automatiquement sur le premier PC. Si le jeu est arrêté sur ce PC, ?????
-
-==Extraits==
-[[Fichier:Game_05.jpg|400px]]
-
-GUI server
-
-[[Fichier:Car 03.png|400px]]
-
-Wheel
-
-[[File:wheel1.png|400px]]
-
-{{#ev:youtube|iswIEhf45Og}}
-
-=Les fichiers=
-
 =Du python =
 [http://www.tutorialsforblender3d.com/GameFunctions/ClassIndex_1.html tutorialsforblender3d.com] Donne toutes les classes du Blender Game Engine Python. Et en particulier [http://www.tutorialsforblender3d.com/GameModule/ClassKX_VechicleWrapper.html Class KX_VehicleWrapper] utilisé par ce jeu.
 
@@ -42,7 +26,7 @@ Les ressources sur ce wiki [[Blender_Game_Bibliographie|Blender_Game_Bibliograph
 Tous les PC et les téléphones doivent être connectés '''sur un même routeur'''.
 
 ==Schéma==
-[[Fichier:Reseau shema principe.png|500px]]
+![Réseau](https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png | 400px)
 
 ==JSON vs OSC==
 Tous ce qui est envoyé est converti en JSON, et encodé UTF-8 (json, encode). Le json met tout dans des dictionnaires, le décodage est facile(json, ast sont des modules standard), de même que la récupération des messages triés.
