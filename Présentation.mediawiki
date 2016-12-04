@@ -1,3 +1,5 @@
+[[https://github.com/sergeLabo/Buggy/blob/master/doc/reseau_shema_principe.png]]
+
 =Un jeu de voiture =
 Les voitures sont gérées par le moteur physique de Blender: [http://bulletphysics.org/wordpress/ Bullet] qui comprend un module spécialisé pour les véhicules.
 
