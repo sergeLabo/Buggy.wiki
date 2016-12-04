@@ -1,0 +1,15 @@
+Ce jeu de voiture a évolué depuis 2010 pour devenir assez complet, avec:
+
+=Blender=
+* Link
+* Import
+* Multi scène
+* Assez peu de briques logiques, beaucoup de scripts python
+
+=Python=
+* Les scripts python sont parfois complexes, et si ils sont compliqués, c'est qu'ils sont mal écrits et mal structurés.
+
+=Points améliorables=
+==Ne jamais avoir à recharger des scripts dans blender==
+Suite à une modification dans un éditeur externe.
+
