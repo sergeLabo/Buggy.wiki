@@ -7,6 +7,9 @@ Ce jeu de voiture a évolué depuis 2010 pour devenir assez complet, avec:
 =Un jeu de voiture =
 Les voitures sont gérées par le moteur physique de Blender: [http://bulletphysics.org/wordpress/ Bullet] qui comprend un module spécialisé pour les véhicules.
 
+'''python
+import ast
+'''
 
 ==Contexte==
 * Debian Jessie
@@ -54,66 +57,7 @@ Tous ce qui est envoyé est converti en JSON, et encodé UTF-8 (json, encode). L
 
 Un message OSC a un tag d'identification. Mes messages json sont construits avec des dictionnaires et des clé qui sont l'équivalent des tags.
 
-===json ast===
-~~~python
-import json
-import ast
-~~~
-
-'''Encodage de data'''
-~~~python
-if isinstance(data, dict):
-    json_data = json.dumps(data)
-~~~
-
-~~~python
-if isinstance(data, dict):
-    json_data = json.dumps(data).encode("utf-8")
-~~~
-
-'''Décodage d'un message'''
-<syntaxhighlight lang ="python">
-decoded_message = ast.literal_eval(message.decode("utf-8"))
-</syntaxhighlight>
-
-
-Message reçu dans blender:
-~~~python
-
-data = {'buggygame': {'level': 1, 'start': 1, 'classement': [], 'reset': 0},
-        'players': {'192.168.1.4': {'port': 36313, 'position': 1, 'insert': 1406360310, 'car': {'name': 'yy',
-                                                                                             'time': 0,
-                                                                                             'loc': [30, -15, 10],
-                                                                                             'rot': [[1, 0, 0], [0, 1, 0],[0, 0, 1]]}
-                                }
-
-                 },
-         'phone': {'toto': {'accy': 10, 'accel': 0, 'brake': 0}
-}
-~~~
-
-Le message avec le tag "players" est récupéré avec:
-<syntaxhighlight lang ="python">
-    if "players" in data:
-        # Recup de players
-        players_dans _data = data["players"]
-</syntaxhighlight>
-
-===Exemple===
-Tous les nombres sont convertis en entiers, à 1/100 près, pour avoir des messages plus courts, et que le routeur passe le débit.
-A vérifier !!!!!!!!!!!!!!
-
-====Aux téléphones====
-<syntaxhighlight lang="python">
-{"Liste des joueurs": ["toto", "titi"]}
-</syntaxhighlight>
-
-=====Messages envoyés par le serveur toutes les secondes en Multicast=====
-<syntaxhighlight lang="python">
-{'Ip Adress': '192.168.1.5'}
-</syntaxhighlight>
-
-===Tous les messages===
+===Messages sur le réseau===
 
 Tous les messages sont dans le fichier message.py
 
@@ -135,11 +79,6 @@ Ne pas lancer de serveur.
 
 =Application Android Wheel=
 Récupérer le fichier whee.apk sur GitHub et l'installer sur le téléphone.
-
-=Fichiers sur GitHub=
-* https://github.com/sergeLabo/Buggy2.74
-
-
 
 =Bugs connus=
 * Pas d'accent dans les "print" dans les __init__() de kivy !
